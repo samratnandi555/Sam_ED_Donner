@@ -1,0 +1,25 @@
+GenAI - Generative Artificial Intelligence
+
+Overview:
+Generative AI (GenAI) refers to artificial intelligence models that can generate new content such as text, images, audio, and video based on patterns learned from training data.
+
+Key Concepts:
+- Machine learning models trained on large datasets
+- Natural Language Processing (NLP) capabilities
+- Image and video generation
+- Predictive and creative applications
+
+Common Applications:
+- Content creation and writing assistance
+- Code generation and programming help
+- Image and design generation
+- Data analysis and insights
+- Customer service automation
+
+Considerations:
+- Accuracy and reliability of generated content
+- Bias in training data
+- Ethical concerns around content authenticity
+- Intellectual property and copyright issues
+
+This note serves as a general reference for understanding GenAI concepts.
